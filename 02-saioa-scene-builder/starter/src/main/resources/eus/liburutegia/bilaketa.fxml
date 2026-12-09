@@ -16,9 +16,9 @@
 <?import javafx.scene.layout.VBox?>
 
 
-<BorderPane prefHeight="320" prefWidth="540" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="eus.liburutegia.controller.BilaketaController">
+<BorderPane prefHeight="320" prefWidth="540" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="eus.liburutegia.controller.BilaketaController" stylesheets="@estiloa.css">
    <top>
-      <Label text=" Liburuak bilatu" BorderPane.alignment="CENTER_LEFT" />
+       <Label text=" Liburuak bilatu" BorderPane.alignment="CENTER_LEFT" styleClass="izenburua" />
    </top>
    <center>
       <GridPane BorderPane.alignment="CENTER">
@@ -35,7 +35,7 @@
         </rowConstraints>
          <children>
             <Label text="Testua:" />
-            <TextField fx:id="testuaField" GridPane.columnIndex="1" />
+             <TextField fx:id="testuaField" onAction="#bilatu" GridPane.columnIndex="1" />
             <Label text="Generoa:" GridPane.rowIndex="1" />
             <ComboBox fx:id="generoaCombo" prefWidth="150.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
             <Label text="Urtea (gutxienez):" GridPane.rowIndex="2" />
@@ -66,7 +66,7 @@
             <HBox alignment="CENTER_RIGHT" prefHeight="100.0" prefWidth="200.0">
                <children>
                   <Button mnemonicParsing="false" onAction="#garbitu" text="Garbitu" />
-                  <Button mnemonicParsing="false" onAction="#bilatu" text="Bilatu" />
+                   <Button mnemonicParsing="false" onAction="#bilatu" text="Bilatu" styleClass="bilatu-botoia" />
                </children>
             </HBox>
             <Label fx:id="mezuaLabel" />

@@ -16,7 +16,7 @@ public class App extends Application {
         SceneManager.aldatu(Pantaila.BILAKETA);
 
         stage.setTitle("Liburutegia");
-        stage.setScene(new Scene(root));
+        stage.setScene(scene);
         stage.show();
     }
 

@@ -62,4 +62,7 @@ public class BilaketaController {
     private void liburuBerria() {
         SceneManager.aldatu(Pantaila.LIBURU_FORM);
     }
+    public void erakutsiMezua(String mezua) {
+        mezuaLabel.setText(mezua);
+    }
 }
